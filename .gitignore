@@ -210,3 +210,4 @@ mcp-toolbox/toolbox
 *.env
 .DS_Store
 .env
+.gemini/
