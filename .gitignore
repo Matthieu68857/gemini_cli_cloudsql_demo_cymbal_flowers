@@ -211,3 +211,5 @@ mcp-toolbox/toolbox
 .DS_Store
 .env
 .gemini/
+.agent/
+.jetskiignore
