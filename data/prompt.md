@@ -21,6 +21,6 @@ Here are the key requirements:
           * Populating that column by generating embeddings from the product descriptions.
           * Making sure the vector column is properly indexed for efficient similarity searches.
 
-Provide first an implementation plan for these changes to provide a seamless dual-search experience for my users.
+Based on what you can observe from the code and database, provide first an implementation plan for these changes to provide a seamless dual-search experience for my users.
 
-One finished, do a walkthrough of the app using your chrome browser extension by trying the queries "blue flowers" and "flowers that look like the sun". Don't verify results, just do the queries so I can watch the demo.
+Don't perform tests, I'll do them manually.
